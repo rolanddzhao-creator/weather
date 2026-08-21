@@ -44,4 +44,5 @@ jobs:
           MY_EMAIL: ${{ secrets.MY_EMAIL }}
           MY_PASSWORD: ${{ secrets.MY_PASSWORD }}
           LAY_EMAIL: ${{ secrets.LAY_EMAIL }}
+          API_KEY: ${{ secrets.API_KEY }}
         run: python main.py
