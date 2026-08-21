@@ -41,7 +41,7 @@ if "raining" in weather_type:
         connection.login(user=my_email, password=my_password)
         msg = "Subject: Best weather provider\n\n its gonna rain in the next 12 hours!"
         connection.sendmail(from_addr=my_email, to_addrs=lay_email, msg=msg)
-elif weather_type == "clear/deadly":
+elif "clear/deadly" in weather_type:
     
     with smtplib.SMTP("smtp.gmail.com", port=587) as connection:
         connection.ehlo()
@@ -51,7 +51,7 @@ elif weather_type == "clear/deadly":
         connection.login(user=my_email, password=my_password)
         msg = "Subject: Best weather provider\n\n its either some nice weather or dangerous if you go outside in the next 12 hours!"
         connection.sendmail(from_addr=my_email, to_addrs=lay_email, msg=msg)
-elif weather_type == "snowing":
+elif "snowing" in weather_type:
     
     with smtplib.SMTP("smtp.gmail.com", port=587) as connection:
         connection.ehlo()
@@ -61,7 +61,7 @@ elif weather_type == "snowing":
         connection.login(user=my_email, password=my_password)
         msg = "Subject: Best weather provider\n\n in the next twelve hours its gonna be snowy and cold at some point"
         connection.sendmail(from_addr=my_email, to_addrs=lay_email, msg=msg)
-elif weather_type == "foggy":
+elif "foggy" in weather_type:
     
     with smtplib.SMTP("smtp.gmail.com", port=587) as connection:
         connection.ehlo()
